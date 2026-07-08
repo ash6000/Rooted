@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode — build output & per-user state (project.yml + .xcodeproj are kept)
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.pbxuser
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Dependency managers (not used, but safe)
+Pods/
+Carthage/Build/
+
+# Misc
+*.log

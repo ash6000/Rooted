@@ -1,0 +1,57 @@
+[
+  { "text": "You don’t have to earn your rest. You already deserve it.", "themeKey": "joy_rest", "segment": "all" },
+  { "text": "Your joy is an act of resistance. Protect it.", "themeKey": "joy_rest", "segment": "all" },
+  { "text": "Rest is not a reward for finishing. It’s how you keep going.", "themeKey": "joy_rest", "segment": "all" },
+  { "text": "Slow mornings are yours to claim, too.", "themeKey": "joy_rest", "segment": "all" },
+  { "text": "You are allowed to put the weight down for a while.", "themeKey": "joy_rest", "segment": "all" },
+  { "text": "Sis, your peace is worth guarding.", "themeKey": "joy_rest", "segment": "black_women" },
+
+  { "text": "You are allowed to take up space, unapologetically.", "themeKey": "confidence", "segment": "all" },
+  { "text": "You don’t have to shrink to make others comfortable.", "themeKey": "confidence", "segment": "all" },
+  { "text": "The room got better the moment you walked in.", "themeKey": "confidence", "segment": "all" },
+  { "text": "Your voice carries. Use it without apology.", "themeKey": "confidence", "segment": "all" },
+  { "text": "King, you were built for this moment.", "themeKey": "confidence", "segment": "black_men" },
+  { "text": "You are not too much. You are exactly enough.", "themeKey": "confidence", "segment": "all" },
+
+  { "text": "Your softness is not weakness. It’s a kind of courage.", "themeKey": "healing", "segment": "all" },
+  { "text": "Healing isn’t linear, and you’re still allowed to be proud of how far you’ve come.", "themeKey": "healing", "segment": "all" },
+  { "text": "You are allowed to feel it all and still keep going.", "themeKey": "healing", "segment": "all" },
+  { "text": "The pressure to be strong all the time is real. Set some of it down.", "themeKey": "healing", "segment": "all" },
+  { "text": "You survived every hard day before this one.", "themeKey": "healing", "segment": "all" },
+  { "text": "Give yourself the grace you hand out so freely.", "themeKey": "healing", "segment": "all" },
+
+  { "text": "You come from people who survived far worse than today.", "themeKey": "ancestry", "segment": "all" },
+  { "text": "You are your ancestors’ wildest dream.", "themeKey": "ancestry", "segment": "all" },
+  { "text": "Generations are standing behind you. You are not alone in this.", "themeKey": "ancestry", "segment": "all" },
+  { "text": "The strength you carry was passed down for a reason.", "themeKey": "ancestry", "segment": "all" },
+  { "text": "Your name means something. Wear it proudly.", "themeKey": "ancestry", "segment": "all" },
+  { "text": "You are building what your grandparents prayed for.", "themeKey": "ancestry", "segment": "all" },
+
+  { "text": "The love you give so freely — turn some of it inward today.", "themeKey": "love", "segment": "all" },
+  { "text": "You are worthy of a love that feels like ease.", "themeKey": "love", "segment": "all" },
+  { "text": "You deserve to be chosen, fully and loudly.", "themeKey": "love", "segment": "all" },
+  { "text": "Let yourself be cared for the way you care for others.", "themeKey": "love", "segment": "all" },
+  { "text": "Your heart is not too much to hold.", "themeKey": "love", "segment": "all" },
+  { "text": "Community is love in action, and you belong to one.", "themeKey": "love", "segment": "all" },
+
+  { "text": "Being the only one in the room doesn’t make you less — it makes you the proof.", "themeKey": "only_one", "segment": "all" },
+  { "text": "You earned your seat. Sit in it fully.", "themeKey": "only_one", "segment": "all" },
+  { "text": "You don’t have to be twice as good to be worthy — but look how good you already are.", "themeKey": "only_one", "segment": "all" },
+  { "text": "Your excellence speaks before you do.", "themeKey": "only_one", "segment": "all" },
+  { "text": "You are opening doors that will stay open for those behind you.", "themeKey": "only_one", "segment": "all" },
+  { "text": "Sis, you belong at every table you’re invited to — and some you’ll build yourself.", "themeKey": "only_one", "segment": "black_women" },
+
+  { "text": "You are building something your grandparents could only dream of.", "themeKey": "money", "segment": "all" },
+  { "text": "You are allowed to want more, and to have it.", "themeKey": "money", "segment": "all" },
+  { "text": "Your ambition is not greed. It’s vision.", "themeKey": "money", "segment": "all" },
+  { "text": "Wealth looks good on you — and on the people you’ll lift with it.", "themeKey": "money", "segment": "all" },
+  { "text": "Every step you take builds the legacy behind you.", "themeKey": "money", "segment": "all" },
+  { "text": "King, provide for yourself with the same devotion you give everyone else.", "themeKey": "money", "segment": "black_men" },
+
+  { "text": "You are held, even when the road is unclear.", "themeKey": "faith", "segment": "all", "isFaith": true },
+  { "text": "Grace covers what worry cannot.", "themeKey": "faith", "segment": "all", "isFaith": true },
+  { "text": "Your steps are ordered, even the uncertain ones.", "themeKey": "faith", "segment": "all", "isFaith": true },
+  { "text": "Faith the size of a mustard seed is still faith.", "themeKey": "faith", "segment": "all", "isFaith": true },
+  { "text": "You were fearfully and wonderfully made.", "themeKey": "faith", "segment": "all", "isFaith": true },
+  { "text": "Rest in the knowing that you are never carried alone.", "themeKey": "faith", "segment": "all", "isFaith": true }
+]
